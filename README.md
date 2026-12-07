@@ -19,10 +19,11 @@ pembelajaran mandiri. Penulis: Muflichatur Rofiah, mahasiswa Informatika UPN "Ve
 
 | Proyek | Metrik utama | Nilai |
 |--------|--------------|-------|
-| Klasifikasi (BMLP) | | |
-| Analisis sentimen | | |
-| Klasifikasi gambar (Animals-10) | Akurasi data uji | |
-| Forecasting Bitcoin | | |
+| BMLP CLustering | Silhouette Score (KMeans) | 0.496 |
+| Klasifikasi (BMLP) | Akurasi data uji | 0.99 (model setelah tuning). Sebelum tuing ada yang 0.95 |
+| Analisis sentimen | Akurasi testing | 93.03% (Random Forest + TF-IDF, split 80/20). Pembanding: SVM 92.57%, Logistic Regression 86.35% |
+| Klasifikasi gambar (Animals-10) | Akurasi data uji | 82.55% (CNN) |
+| Forecasting Bitcoin | | beum ada |
 
 ## Cara menjalankan
 
